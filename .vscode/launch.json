@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch PayFlow Application",
+            "request": "launch",
+            "mainClass": "com.payflow.PayFlowApplication",
+            "projectName": "payflow-system",
+            "args": ""
+        },
+        {
+            "type": "java",
+            "name": "Debug PayFlow Application",
+            "request": "launch",
+            "mainClass": "com.payflow.PayFlowApplication",
+            "projectName": "payflow-system",
+            "args": "",
+            "vmArgs": "-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=y,address=5005"
+        }
+    ]
+}

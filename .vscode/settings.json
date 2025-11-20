@@ -1,0 +1,27 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.saveActions.organizeImports": true,
+    "java.format.settings.url": "https://raw.githubusercontent.com/google/styleguide/gh-pages/eclipse-java-google-style.xml",
+    "files.exclude": {
+        "**/target": true,
+        "**/.git": true,
+        "**/.DS_Store": true
+    },
+    "java.configuration.maven.userSettings": null,
+    "maven.view": "hierarchical",
+    "maven.executable.path": "mvn",
+    "java.server.launchMode": "Standard",
+    "spring-boot.ls.checkforjvmargs": false,
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#1e3a8a",
+        "titleBar.activeForeground": "#ffffff"
+    },
+    "emmet.includeLanguages": {
+        "jsp": "html"
+    },
+    "files.associations": {
+        "*.jsp": "jsp"
+    }
+}
